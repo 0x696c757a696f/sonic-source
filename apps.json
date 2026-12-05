@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.7.0",
+                                          "date":  "2026-12-05",
+                                          "localizedDescription":  "记录：右滑置顶，左滑改名/删除，长按菜单；「选择」后可批量置顶、分享、删除。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.7.0/SonioxLive-0.7.0.ipa",
+                                          "size":  3709057,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.6.1",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "LiveContainer 多任务模式下给出说明，而不是录不了音。",
@@ -96,11 +104,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.6.1",
-                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.6.1/SonioxLive-0.6.1.ipa",
-                     "size":  3663235,
+                     "version":  "0.7.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.7.0/SonioxLive-0.7.0.ipa",
+                     "size":  3709057,
                      "versionDate":  "2026-12-05",
-                     "versionDescription":  "LiveContainer 多任务模式下给出说明，而不是录不了音。"
+                     "versionDescription":  "记录：右滑置顶，左滑改名/删除，长按菜单；「选择」后可批量置顶、分享、删除。"
                  }
              ],
     "news":  [
