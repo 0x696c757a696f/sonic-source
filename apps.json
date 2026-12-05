@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.4.0",
+                                          "date":  "2026-12-05",
+                                          "localizedDescription":  "双向翻译；说完一句自动断句（更快出定稿）；小窗跟随双语/原文/翻译；录音时可打标记；记录里点一句话从那里播放；搜索所有转写。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.4.0/SonioxLive-0.4.0.ipa",
+                                          "size":  446720,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.3.0",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "设置里新增「识别语言」：自动识别 / 优先这些语言 / 只识别这些语言。",
@@ -40,11 +48,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.3.0",
-                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.3.0/SonioxLive-0.3.0.ipa",
-                     "size":  397604,
+                     "version":  "0.4.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.4.0/SonioxLive-0.4.0.ipa",
+                     "size":  446720,
                      "versionDate":  "2026-12-05",
-                     "versionDescription":  "设置里新增「识别语言」：自动识别 / 优先这些语言 / 只识别这些语言。"
+                     "versionDescription":  "双向翻译；说完一句自动断句（更快出定稿）；小窗跟随双语/原文/翻译；录音时可打标记；记录里点一句话从那里播放；搜索所有转写。"
                  }
              ],
     "news":  [
