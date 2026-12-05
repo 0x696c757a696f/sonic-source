@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.5.0",
+                                          "date":  "2026-12-05",
+                                          "localizedDescription":  "说话人识别优化：一闪而过的“新说话人”不再出现；记录里自动合并误判；区分说话人时不再降低准确率。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.5.0/SonioxLive-0.5.0.ipa",
+                                          "size":  474797,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.4.2",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "性能优化：长时间录音不再越来越卡；搜索在后台进行；小窗省电。",
@@ -64,11 +72,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.4.2",
-                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.4.2/SonioxLive-0.4.2.ipa",
-                     "size":  465960,
+                     "version":  "0.5.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.5.0/SonioxLive-0.5.0.ipa",
+                     "size":  474797,
                      "versionDate":  "2026-12-05",
-                     "versionDescription":  "性能优化：长时间录音不再越来越卡；搜索在后台进行；小窗省电。"
+                     "versionDescription":  "说话人识别优化：一闪而过的“新说话人”不再出现；记录里自动合并误判；区分说话人时不再降低准确率。"
                  }
              ],
     "news":  [
