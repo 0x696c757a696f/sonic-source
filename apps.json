@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.4.1",
+                                          "date":  "2026-12-05",
+                                          "localizedDescription":  "每条记录里可以搜索，命中的句子高亮，点一下从那里播放。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.4.1/SonioxLive-0.4.1.ipa",
+                                          "size":  454639,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.4.0",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "双向翻译；说完一句自动断句（更快出定稿）；小窗跟随双语/原文/翻译；录音时可打标记；记录里点一句话从那里播放；搜索所有转写。",
@@ -48,11 +56,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.4.0",
-                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.4.0/SonioxLive-0.4.0.ipa",
-                     "size":  446720,
+                     "version":  "0.4.1",
+                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.4.1/SonioxLive-0.4.1.ipa",
+                     "size":  454639,
                      "versionDate":  "2026-12-05",
-                     "versionDescription":  "双向翻译；说完一句自动断句（更快出定稿）；小窗跟随双语/原文/翻译；录音时可打标记；记录里点一句话从那里播放；搜索所有转写。"
+                     "versionDescription":  "每条记录里可以搜索，命中的句子高亮，点一下从那里播放。"
                  }
              ],
     "news":  [
