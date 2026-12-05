@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.3.0",
+                                          "date":  "2026-12-05",
+                                          "localizedDescription":  "设置里新增「识别语言」：自动识别 / 优先这些语言 / 只识别这些语言。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.3.0/SonioxLive-0.3.0.ipa",
+                                          "size":  397604,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.2.1",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "小窗改成上下紧挨、居中的双语字幕，字更大，去掉播放控制；新字幕即时显示；加了图标。",
@@ -32,11 +40,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.2.1",
-                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.2.1/SonioxLive-0.2.1.ipa",
-                     "size":  388217,
+                     "version":  "0.3.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.3.0/SonioxLive-0.3.0.ipa",
+                     "size":  397604,
                      "versionDate":  "2026-12-05",
-                     "versionDescription":  "小窗改成上下紧挨、居中的双语字幕，字更大，去掉播放控制；新字幕即时显示；加了图标。"
+                     "versionDescription":  "设置里新增「识别语言」：自动识别 / 优先这些语言 / 只识别这些语言。"
                  }
              ],
     "news":  [
