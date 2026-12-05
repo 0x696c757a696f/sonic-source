@@ -1,0 +1,27 @@
+{
+  "name": "Soniox Live",
+  "identifier": "io.github.0x696c757a696f.soniox-live",
+  "sourceURL": "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/icon.png",
+  "tintColor": "#1E3C96",
+  "apps": [
+    {
+      "name": "Soniox 实时转写",
+      "bundleIdentifier": "local.soniox.live",
+      "developerName": "0x696c757a696f",
+      "subtitle": "实时转写 + 双语字幕小窗",
+      "localizedDescription": "用 Soniox 实时语音识别做课堂转写：锁屏后台录音、断网不丢、双语显示、画中画双语字幕小窗。需要自己的 Soniox API key。",
+      "iconURL": "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/icon.png",
+      "tintColor": "#1E3C96",
+      "category": "productivity",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMicrophoneUsageDescription": "录音并实时转写课堂内容。"
+        }
+      },
+      "versions": []
+    }
+  ],
+  "news": []
+}
