@@ -1,27 +1,45 @@
 {
-  "name": "Soniox Live",
-  "identifier": "io.github.0x696c757a696f.soniox-live",
-  "sourceURL": "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/apps.json",
-  "iconURL": "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/icon.png",
-  "tintColor": "#1E3C96",
-  "apps": [
-    {
-      "name": "Soniox 实时转写",
-      "bundleIdentifier": "local.soniox.live",
-      "developerName": "0x696c757a696f",
-      "subtitle": "实时转写 + 双语字幕小窗",
-      "localizedDescription": "用 Soniox 实时语音识别做课堂转写：锁屏后台录音、断网不丢、双语显示、画中画双语字幕小窗。需要自己的 Soniox API key。",
-      "iconURL": "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/icon.png",
-      "tintColor": "#1E3C96",
-      "category": "productivity",
-      "appPermissions": {
-        "entitlements": [],
-        "privacy": {
-          "NSMicrophoneUsageDescription": "录音并实时转写课堂内容。"
-        }
-      },
-      "versions": []
-    }
-  ],
-  "news": []
+    "name":  "Soniox Live",
+    "identifier":  "io.github.0x696c757a696f.soniox-live",
+    "sourceURL":  "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/apps.json",
+    "iconURL":  "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/icon.png",
+    "tintColor":  "#1E3C96",
+    "apps":  [
+                 {
+                     "name":  "Soniox 实时转写",
+                     "bundleIdentifier":  "local.soniox.live",
+                     "developerName":  "0x696c757a696f",
+                     "subtitle":  "实时转写 + 双语字幕小窗",
+                     "localizedDescription":  "用 Soniox 实时语音识别做课堂转写：锁屏后台录音、断网不丢、双语显示、画中画双语字幕小窗。需要自己的 Soniox API key。",
+                     "iconURL":  "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/icon.png",
+                     "tintColor":  "#1E3C96",
+                     "category":  "productivity",
+                     "appPermissions":  {
+                                            "entitlements":  [
+
+                                                             ],
+                                            "privacy":  {
+                                                            "NSMicrophoneUsageDescription":  "录音并实时转写课堂内容。"
+                                                        }
+                                        },
+                     "versions":  [
+                                      {
+                                          "version":  "0.2.1",
+                                          "date":  "2026-12-05",
+                                          "localizedDescription":  "小窗改成上下紧挨、居中的双语字幕，字更大，去掉播放控制；新字幕即时显示；加了图标。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.2.1/SonioxLive-0.2.1.ipa",
+                                          "size":  388217,
+                                          "minOSVersion":  "16.0"
+                                      }
+                                  ],
+                     "version":  "0.2.1",
+                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.2.1/SonioxLive-0.2.1.ipa",
+                     "size":  388217,
+                     "versionDate":  "2026-12-05",
+                     "versionDescription":  "小窗改成上下紧挨、居中的双语字幕，字更大，去掉播放控制；新字幕即时显示；加了图标。"
+                 }
+             ],
+    "news":  [
+
+             ]
 }
