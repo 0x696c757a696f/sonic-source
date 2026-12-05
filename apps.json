@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.6.0",
+                                          "date":  "2026-12-05",
+                                          "localizedDescription":  "只用后量子加密：所有 iOS 版本都强制 X25519MLKEM768 密钥交换，服务器不支持就拒绝连接，不再退回普通加密。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.6.0/SonioxLive-0.6.0.ipa",
+                                          "size":  3663110,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.5.1",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "网络安全：只用 TLS 1.3；所有连接都走支持后量子密钥交换的服务器；不缓存任何网络数据。",
@@ -80,11 +88,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.5.1",
-                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.5.1/SonioxLive-0.5.1.ipa",
-                     "size":  480352,
+                     "version":  "0.6.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.6.0/SonioxLive-0.6.0.ipa",
+                     "size":  3663110,
                      "versionDate":  "2026-12-05",
-                     "versionDescription":  "网络安全：只用 TLS 1.3；所有连接都走支持后量子密钥交换的服务器；不缓存任何网络数据。"
+                     "versionDescription":  "只用后量子加密：所有 iOS 版本都强制 X25519MLKEM768 密钥交换，服务器不支持就拒绝连接，不再退回普通加密。"
                  }
              ],
     "news":  [
