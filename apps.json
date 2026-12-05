@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.6.1",
+                                          "date":  "2026-12-05",
+                                          "localizedDescription":  "LiveContainer 多任务模式下给出说明，而不是录不了音。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.6.1/SonioxLive-0.6.1.ipa",
+                                          "size":  3663235,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.6.0",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "只用后量子加密：所有 iOS 版本都强制 X25519MLKEM768 密钥交换，服务器不支持就拒绝连接，不再退回普通加密。",
@@ -88,11 +96,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.6.0",
-                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.6.0/SonioxLive-0.6.0.ipa",
-                     "size":  3663110,
+                     "version":  "0.6.1",
+                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.6.1/SonioxLive-0.6.1.ipa",
+                     "size":  3663235,
                      "versionDate":  "2026-12-05",
-                     "versionDescription":  "只用后量子加密：所有 iOS 版本都强制 X25519MLKEM768 密钥交换，服务器不支持就拒绝连接，不再退回普通加密。"
+                     "versionDescription":  "LiveContainer 多任务模式下给出说明，而不是录不了音。"
                  }
              ],
     "news":  [
