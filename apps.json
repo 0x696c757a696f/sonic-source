@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.9.1",
+                                          "date":  "2026-12-06",
+                                          "localizedDescription":  "提速：本机 AI 只送相关片段、分段并行提炼、流式输出；云端 AI 精简输入、自动重试、超长自动处理；修复 Apple 智能安全检查组件报错。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.9.1/Sonic-0.9.1.ipa",
+                                          "size":  4365537,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.9.0",
                                           "date":  "2026-12-06",
                                           "localizedDescription":  "改名 Sonic；支持 13 个转写服务（实时/文件）和 30+ 个 AI 服务（含混元、豆包、千问、Kimi、MiniMax、智谱、MOSS 等），可从列表选模型；Apple 本机智能与本机听写；余额/额度查看；JSON 一次导入全部 Key。默认只用后量子 TLS，不支持的服务需在设置里单独允许经典 TLS。",
@@ -120,11 +128,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.9.0",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.9.0/Sonic-0.9.0.ipa",
-                     "size":  4318097,
+                     "version":  "0.9.1",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.9.1/Sonic-0.9.1.ipa",
+                     "size":  4365537,
                      "versionDate":  "2026-12-06",
-                     "versionDescription":  "改名 Sonic；支持 13 个转写服务（实时/文件）和 30+ 个 AI 服务（含混元、豆包、千问、Kimi、MiniMax、智谱、MOSS 等），可从列表选模型；Apple 本机智能与本机听写；余额/额度查看；JSON 一次导入全部 Key。默认只用后量子 TLS，不支持的服务需在设置里单独允许经典 TLS。"
+                     "versionDescription":  "提速：本机 AI 只送相关片段、分段并行提炼、流式输出；云端 AI 精简输入、自动重试、超长自动处理；修复 Apple 智能安全检查组件报错。"
                  }
              ],
     "news":  [
