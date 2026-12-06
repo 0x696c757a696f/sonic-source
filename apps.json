@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.10.0",
+                                          "date":  "2026-12-06",
+                                          "localizedDescription":  "新增：AI 纪要考试速览/对我重要的/思维导图/重点速览；Sync AI 按主题分组、讨论题震动提醒；对话页可跨录音提问并支持深度思考；说话人改名；导出可附 AI 纪要和卡片；所有转写服务都能实时翻译（Apple 本机或 AI）；朗读译文（同声传译）；面对面模式；回声消除与降噪。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.10.0/Sonic-0.10.0.ipa",
+                                          "size":  4551640,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.9.1",
                                           "date":  "2026-12-06",
                                           "localizedDescription":  "提速：本机 AI 只送相关片段、分段并行提炼、流式输出；云端 AI 精简输入、自动重试、超长自动处理；修复 Apple 智能安全检查组件报错。",
@@ -128,11 +136,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.9.1",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.9.1/Sonic-0.9.1.ipa",
-                     "size":  4365537,
+                     "version":  "0.10.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.10.0/Sonic-0.10.0.ipa",
+                     "size":  4551640,
                      "versionDate":  "2026-12-06",
-                     "versionDescription":  "提速：本机 AI 只送相关片段、分段并行提炼、流式输出；云端 AI 精简输入、自动重试、超长自动处理；修复 Apple 智能安全检查组件报错。"
+                     "versionDescription":  "新增：AI 纪要考试速览/对我重要的/思维导图/重点速览；Sync AI 按主题分组、讨论题震动提醒；对话页可跨录音提问并支持深度思考；说话人改名；导出可附 AI 纪要和卡片；所有转写服务都能实时翻译（Apple 本机或 AI）；朗读译文（同声传译）；面对面模式；回声消除与降噪。"
                  }
              ],
     "news":  [
