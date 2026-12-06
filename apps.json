@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.11.1",
+                                          "date":  "2026-12-06",
+                                          "localizedDescription":  "导入背景合并为一个入口（剪贴板或文件 → 新建或覆盖）；修复选了 JSON 文件没反应；导入更宽容（AI 回答里的多余文字、中文引号、多余逗号都能读），失败会说明原因；支持导入/导出 Sokuji 词表。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.11.1/Sonic-0.11.1.ipa",
+                                          "size":  4734140,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.11.0",
                                           "date":  "2026-12-06",
                                           "localizedDescription":  "新增：背景模式（每门课/每类会议一套背景，录音页一键切换，录音记住所用背景）；AI 纪要、卡片、对话会参考录音背景；可复制 AI 生成模板、从剪贴板导入为新模式；录音来源可选系统声音（屏幕录制，安装时请保留扩展）；「词典与 context」改为「词典与背景」。",
@@ -144,11 +152,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.11.0",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.11.0/Sonic-0.11.0.ipa",
-                     "size":  4703636,
+                     "version":  "0.11.1",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.11.1/Sonic-0.11.1.ipa",
+                     "size":  4734140,
                      "versionDate":  "2026-12-06",
-                     "versionDescription":  "新增：背景模式（每门课/每类会议一套背景，录音页一键切换，录音记住所用背景）；AI 纪要、卡片、对话会参考录音背景；可复制 AI 生成模板、从剪贴板导入为新模式；录音来源可选系统声音（屏幕录制，安装时请保留扩展）；「词典与 context」改为「词典与背景」。"
+                     "versionDescription":  "导入背景合并为一个入口（剪贴板或文件 → 新建或覆盖）；修复选了 JSON 文件没反应；导入更宽容（AI 回答里的多余文字、中文引号、多余逗号都能读），失败会说明原因；支持导入/导出 Sokuji 词表。"
                  }
              ],
     "news":  [
