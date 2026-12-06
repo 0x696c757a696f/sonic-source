@@ -1,17 +1,17 @@
 {
-    "name":  "Soniox Live",
+    "name":  "Sonic",
     "identifier":  "io.github.0x696c757a696f.soniox-live",
-    "sourceURL":  "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/apps.json",
-    "iconURL":  "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/icon.png",
+    "sourceURL":  "https://raw.githubusercontent.com/0x696c757a696f/sonic-source/main/apps.json",
+    "iconURL":  "https://raw.githubusercontent.com/0x696c757a696f/sonic-source/main/icon.png",
     "tintColor":  "#1E3C96",
     "apps":  [
                  {
-                     "name":  "Soniox 实时转写",
+                     "name":  "Sonic",
                      "bundleIdentifier":  "local.soniox.live",
                      "developerName":  "0x696c757a696f",
-                     "subtitle":  "实时转写 + 双语字幕小窗",
-                     "localizedDescription":  "用 Soniox 实时语音识别做课堂转写：锁屏后台录音、断网不丢、双语显示、画中画双语字幕小窗。需要自己的 Soniox API key。",
-                     "iconURL":  "https://raw.githubusercontent.com/0x696c757a696f/soniox-live-source/main/icon.png",
+                     "subtitle":  "实时转写 · 双语字幕小窗 · AI 纪要",
+                     "localizedDescription":  "课堂/会议实时转写：Soniox、Speechmatics、ElevenLabs、Deepgram、AssemblyAI、阿里云等多家语音识别；锁屏后台录音、断网不丢、双语显示、画中画字幕小窗；导入音频批量转写；AI 纪要/问答/实时卡片（Claude、OpenAI、Gemini、DeepSeek、混元、豆包、千问、Kimi、MiniMax、智谱等）。默认只用后量子 TLS。需要自己的 API key。",
+                     "iconURL":  "https://raw.githubusercontent.com/0x696c757a696f/sonic-source/main/icon.png",
                      "tintColor":  "#1E3C96",
                      "category":  "productivity",
                      "appPermissions":  {
@@ -24,10 +24,18 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.9.0",
+                                          "date":  "2026-12-06",
+                                          "localizedDescription":  "改名 Sonic；支持 13 个转写服务（实时/文件）和 30+ 个 AI 服务（含混元、豆包、千问、Kimi、MiniMax、智谱、MOSS 等），可从列表选模型；Apple 本机智能与本机听写；余额/额度查看；JSON 一次导入全部 Key。默认只用后量子 TLS，不支持的服务需在设置里单独允许经典 TLS。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.9.0/Sonic-0.9.0.ipa",
+                                          "size":  4318097,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.8.0",
                                           "date":  "2026-12-06",
                                           "localizedDescription":  "导出（Word/PDF/TXT/Markdown 预设）、导入音频批量转写、精确重新转写、文件夹、裁剪/拆分、倍速播放、小窗比例、AI 纪要/问答/实时卡片（后量子 TLS）、新界面",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.8.0/SonioxLive-0.8.0.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.8.0/SonioxLive-0.8.0.ipa",
                                           "size":  4100509,
                                           "minOSVersion":  "16.0"
                                       },
@@ -35,7 +43,7 @@
                                           "version":  "0.7.0",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "记录：右滑置顶，左滑改名/删除，长按菜单；「选择」后可批量置顶、分享、删除。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.7.0/SonioxLive-0.7.0.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.7.0/SonioxLive-0.7.0.ipa",
                                           "size":  3709057,
                                           "minOSVersion":  "16.0"
                                       },
@@ -43,7 +51,7 @@
                                           "version":  "0.6.1",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "LiveContainer 多任务模式下给出说明，而不是录不了音。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.6.1/SonioxLive-0.6.1.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.6.1/SonioxLive-0.6.1.ipa",
                                           "size":  3663235,
                                           "minOSVersion":  "16.0"
                                       },
@@ -51,7 +59,7 @@
                                           "version":  "0.6.0",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "只用后量子加密：所有 iOS 版本都强制 X25519MLKEM768 密钥交换，服务器不支持就拒绝连接，不再退回普通加密。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.6.0/SonioxLive-0.6.0.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.6.0/SonioxLive-0.6.0.ipa",
                                           "size":  3663110,
                                           "minOSVersion":  "16.0"
                                       },
@@ -59,7 +67,7 @@
                                           "version":  "0.5.1",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "网络安全：只用 TLS 1.3；所有连接都走支持后量子密钥交换的服务器；不缓存任何网络数据。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.5.1/SonioxLive-0.5.1.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.5.1/SonioxLive-0.5.1.ipa",
                                           "size":  480352,
                                           "minOSVersion":  "16.0"
                                       },
@@ -67,7 +75,7 @@
                                           "version":  "0.5.0",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "说话人识别优化：一闪而过的“新说话人”不再出现；记录里自动合并误判；区分说话人时不再降低准确率。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.5.0/SonioxLive-0.5.0.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.5.0/SonioxLive-0.5.0.ipa",
                                           "size":  474797,
                                           "minOSVersion":  "16.0"
                                       },
@@ -75,7 +83,7 @@
                                           "version":  "0.4.2",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "性能优化：长时间录音不再越来越卡；搜索在后台进行；小窗省电。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.4.2/SonioxLive-0.4.2.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.4.2/SonioxLive-0.4.2.ipa",
                                           "size":  465960,
                                           "minOSVersion":  "16.0"
                                       },
@@ -83,7 +91,7 @@
                                           "version":  "0.4.1",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "每条记录里可以搜索，命中的句子高亮，点一下从那里播放。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.4.1/SonioxLive-0.4.1.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.4.1/SonioxLive-0.4.1.ipa",
                                           "size":  454639,
                                           "minOSVersion":  "16.0"
                                       },
@@ -91,7 +99,7 @@
                                           "version":  "0.4.0",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "双向翻译；说完一句自动断句（更快出定稿）；小窗跟随双语/原文/翻译；录音时可打标记；记录里点一句话从那里播放；搜索所有转写。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.4.0/SonioxLive-0.4.0.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.4.0/SonioxLive-0.4.0.ipa",
                                           "size":  446720,
                                           "minOSVersion":  "16.0"
                                       },
@@ -99,7 +107,7 @@
                                           "version":  "0.3.0",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "设置里新增「识别语言」：自动识别 / 优先这些语言 / 只识别这些语言。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.3.0/SonioxLive-0.3.0.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.3.0/SonioxLive-0.3.0.ipa",
                                           "size":  397604,
                                           "minOSVersion":  "16.0"
                                       },
@@ -107,16 +115,16 @@
                                           "version":  "0.2.1",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "小窗改成上下紧挨、居中的双语字幕，字更大，去掉播放控制；新字幕即时显示；加了图标。",
-                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.2.1/SonioxLive-0.2.1.ipa",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.2.1/SonioxLive-0.2.1.ipa",
                                           "size":  388217,
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.8.0",
-                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.8.0/SonioxLive-0.8.0.ipa",
-                     "size":  4100509,
+                     "version":  "0.9.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.9.0/Sonic-0.9.0.ipa",
+                     "size":  4318097,
                      "versionDate":  "2026-12-06",
-                     "versionDescription":  "导出（Word/PDF/TXT/Markdown 预设）、导入音频批量转写、精确重新转写、文件夹、裁剪/拆分、倍速播放、小窗比例、AI 纪要/问答/实时卡片（后量子 TLS）、新界面"
+                     "versionDescription":  "改名 Sonic；支持 13 个转写服务（实时/文件）和 30+ 个 AI 服务（含混元、豆包、千问、Kimi、MiniMax、智谱、MOSS 等），可从列表选模型；Apple 本机智能与本机听写；余额/额度查看；JSON 一次导入全部 Key。默认只用后量子 TLS，不支持的服务需在设置里单独允许经典 TLS。"
                  }
              ],
     "news":  [
