@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.11.0",
+                                          "date":  "2026-12-06",
+                                          "localizedDescription":  "新增：背景模式（每门课/每类会议一套背景，录音页一键切换，录音记住所用背景）；AI 纪要、卡片、对话会参考录音背景；可复制 AI 生成模板、从剪贴板导入为新模式；录音来源可选系统声音（屏幕录制，安装时请保留扩展）；「词典与 context」改为「词典与背景」。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.11.0/Sonic-0.11.0.ipa",
+                                          "size":  4703636,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.10.0",
                                           "date":  "2026-12-06",
                                           "localizedDescription":  "新增：AI 纪要考试速览/对我重要的/思维导图/重点速览；Sync AI 按主题分组、讨论题震动提醒；对话页可跨录音提问并支持深度思考；说话人改名；导出可附 AI 纪要和卡片；所有转写服务都能实时翻译（Apple 本机或 AI）；朗读译文（同声传译）；面对面模式；回声消除与降噪。",
@@ -136,11 +144,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.10.0",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.10.0/Sonic-0.10.0.ipa",
-                     "size":  4551640,
+                     "version":  "0.11.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.11.0/Sonic-0.11.0.ipa",
+                     "size":  4703636,
                      "versionDate":  "2026-12-06",
-                     "versionDescription":  "新增：AI 纪要考试速览/对我重要的/思维导图/重点速览；Sync AI 按主题分组、讨论题震动提醒；对话页可跨录音提问并支持深度思考；说话人改名；导出可附 AI 纪要和卡片；所有转写服务都能实时翻译（Apple 本机或 AI）；朗读译文（同声传译）；面对面模式；回声消除与降噪。"
+                     "versionDescription":  "新增：背景模式（每门课/每类会议一套背景，录音页一键切换，录音记住所用背景）；AI 纪要、卡片、对话会参考录音背景；可复制 AI 生成模板、从剪贴板导入为新模式；录音来源可选系统声音（屏幕录制，安装时请保留扩展）；「词典与 context」改为「词典与背景」。"
                  }
              ],
     "news":  [
