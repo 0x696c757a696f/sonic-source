@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.8.0",
+                                          "date":  "2026-12-06",
+                                          "localizedDescription":  "导出（Word/PDF/TXT/Markdown 预设）、导入音频批量转写、精确重新转写、文件夹、裁剪/拆分、倍速播放、小窗比例、AI 纪要/问答/实时卡片（后量子 TLS）、新界面",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.8.0/SonioxLive-0.8.0.ipa",
+                                          "size":  4100509,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.7.0",
                                           "date":  "2026-12-05",
                                           "localizedDescription":  "记录：右滑置顶，左滑改名/删除，长按菜单；「选择」后可批量置顶、分享、删除。",
@@ -104,11 +112,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.7.0",
-                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.7.0/SonioxLive-0.7.0.ipa",
-                     "size":  3709057,
-                     "versionDate":  "2026-12-05",
-                     "versionDescription":  "记录：右滑置顶，左滑改名/删除，长按菜单；「选择」后可批量置顶、分享、删除。"
+                     "version":  "0.8.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/soniox-live-source/releases/download/v0.8.0/SonioxLive-0.8.0.ipa",
+                     "size":  4100509,
+                     "versionDate":  "2026-12-06",
+                     "versionDescription":  "导出（Word/PDF/TXT/Markdown 预设）、导入音频批量转写、精确重新转写、文件夹、裁剪/拆分、倍速播放、小窗比例、AI 纪要/问答/实时卡片（后量子 TLS）、新界面"
                  }
              ],
     "news":  [
