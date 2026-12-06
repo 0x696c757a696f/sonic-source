@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.12.0",
+                                          "date":  "2026-12-06",
+                                          "localizedDescription":  "新增同传服务：OpenAI Realtime / Translate / Live、通义 LiveTranslate（国内/国际）、豆包同声传译 2.0；背景和词表会发给所有支持的转写服务（Speechmatics、ElevenLabs、xAI、Deepgram、AssemblyAI、Mistral、Cartesia ink-2、OpenAI/Groq 提示词）；AI 逐句翻译按术语译法翻；词典页显示当前服务收到哪些背景。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.12.0/Sonic-0.12.0.ipa",
+                                          "size":  4788547,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.11.1",
                                           "date":  "2026-12-06",
                                           "localizedDescription":  "导入背景合并为一个入口（剪贴板或文件 → 新建或覆盖）；修复选了 JSON 文件没反应；导入更宽容（AI 回答里的多余文字、中文引号、多余逗号都能读），失败会说明原因；支持导入/导出 Sokuji 词表。",
@@ -152,11 +160,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.11.1",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.11.1/Sonic-0.11.1.ipa",
-                     "size":  4734140,
+                     "version":  "0.12.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.12.0/Sonic-0.12.0.ipa",
+                     "size":  4788547,
                      "versionDate":  "2026-12-06",
-                     "versionDescription":  "导入背景合并为一个入口（剪贴板或文件 → 新建或覆盖）；修复选了 JSON 文件没反应；导入更宽容（AI 回答里的多余文字、中文引号、多余逗号都能读），失败会说明原因；支持导入/导出 Sokuji 词表。"
+                     "versionDescription":  "新增同传服务：OpenAI Realtime / Translate / Live、通义 LiveTranslate（国内/国际）、豆包同声传译 2.0；背景和词表会发给所有支持的转写服务（Speechmatics、ElevenLabs、xAI、Deepgram、AssemblyAI、Mistral、Cartesia ink-2、OpenAI/Groq 提示词）；AI 逐句翻译按术语译法翻；词典页显示当前服务收到哪些背景。"
                  }
              ],
     "news":  [
