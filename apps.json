@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.13.0",
+                                          "date":  "2026-12-07",
+                                          "localizedDescription":  "新增 OpenAI（gpt-live-transcribe）和 Mistral Voxtral 实时转写；声音小时自动放大；核对并更新各家 AI 模型（混元改 TokenHub、Meta 改 Muse、DeepSeek 深度思考等）；通义/豆包同传修正；Soniox 背景过长自动截短，请求被拒时显示原因；设置里说明回声消除会消掉手机外放声音",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.0/Sonic-0.13.0.ipa",
+                                          "size":  4818310,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.12.1",
                                           "date":  "2026-12-06",
                                           "localizedDescription":  "核对各服务官方文档后修正模型与协议：OpenAI 新增 gpt-transcribe，同传换用 gpt-live-transcribe，Live 升级 gpt-live-1.1；ElevenLabs v3；Cartesia ink-preview；AssemblyAI 新模型且实时可分说话人；Speechmatics 多语言；阿里云 qwen-audio 收热词；通义同传与豆包同传修正连接与鉴权；MOSS 收专有名词",
@@ -168,11 +176,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.12.1",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.12.1/Sonic-0.12.1.ipa",
-                     "size":  4795295,
-                     "versionDate":  "2026-12-06",
-                     "versionDescription":  "核对各服务官方文档后修正模型与协议：OpenAI 新增 gpt-transcribe，同传换用 gpt-live-transcribe，Live 升级 gpt-live-1.1；ElevenLabs v3；Cartesia ink-preview；AssemblyAI 新模型且实时可分说话人；Speechmatics 多语言；阿里云 qwen-audio 收热词；通义同传与豆包同传修正连接与鉴权；MOSS 收专有名词"
+                     "version":  "0.13.0",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.0/Sonic-0.13.0.ipa",
+                     "size":  4818310,
+                     "versionDate":  "2026-12-07",
+                     "versionDescription":  "新增 OpenAI（gpt-live-transcribe）和 Mistral Voxtral 实时转写；声音小时自动放大；核对并更新各家 AI 模型（混元改 TokenHub、Meta 改 Muse、DeepSeek 深度思考等）；通义/豆包同传修正；Soniox 背景过长自动截短，请求被拒时显示原因；设置里说明回声消除会消掉手机外放声音"
                  }
              ],
     "news":  [
