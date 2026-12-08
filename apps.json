@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.13.1",
+                                          "date":  "2026-12-08",
+                                          "localizedDescription":  "回声消除改为只在「朗读译文」且手机外放时自动开启，不再把外放视频和小声音消掉",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.1/Sonic-0.13.1.ipa",
+                                          "size":  4821593,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.13.0",
                                           "date":  "2026-12-07",
                                           "localizedDescription":  "新增 OpenAI（gpt-live-transcribe）和 Mistral Voxtral 实时转写；声音小时自动放大；核对并更新各家 AI 模型（混元改 TokenHub、Meta 改 Muse、DeepSeek 深度思考等）；通义/豆包同传修正；Soniox 背景过长自动截短，请求被拒时显示原因；设置里说明回声消除会消掉手机外放声音",
@@ -176,11 +184,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.13.0",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.0/Sonic-0.13.0.ipa",
-                     "size":  4818310,
-                     "versionDate":  "2026-12-07",
-                     "versionDescription":  "新增 OpenAI（gpt-live-transcribe）和 Mistral Voxtral 实时转写；声音小时自动放大；核对并更新各家 AI 模型（混元改 TokenHub、Meta 改 Muse、DeepSeek 深度思考等）；通义/豆包同传修正；Soniox 背景过长自动截短，请求被拒时显示原因；设置里说明回声消除会消掉手机外放声音"
+                     "version":  "0.13.1",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.1/Sonic-0.13.1.ipa",
+                     "size":  4821593,
+                     "versionDate":  "2026-12-08",
+                     "versionDescription":  "回声消除改为只在「朗读译文」且手机外放时自动开启，不再把外放视频和小声音消掉"
                  }
              ],
     "news":  [
