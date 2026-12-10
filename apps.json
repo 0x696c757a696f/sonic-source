@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.13.7",
+                                          "date":  "2026-12-10",
+                                          "localizedDescription":  "实时双语按段落合并、时间标签更少；Soniox Key 测试误报修复；AI 纪要/问答/卡片/同传改为通用提示词；转写每段显示时间",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.7/Sonic-0.13.7.ipa",
+                                          "size":  4871727,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.13.1",
                                           "date":  "2026-12-08",
                                           "localizedDescription":  "回声消除改为只在「朗读译文」且手机外放时自动开启，不再把外放视频和小声音消掉",
@@ -184,11 +192,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.13.1",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.1/Sonic-0.13.1.ipa",
-                     "size":  4821593,
-                     "versionDate":  "2026-12-08",
-                     "versionDescription":  "回声消除改为只在「朗读译文」且手机外放时自动开启，不再把外放视频和小声音消掉"
+                     "version":  "0.13.7",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.7/Sonic-0.13.7.ipa",
+                     "size":  4871727,
+                     "versionDate":  "2026-12-10",
+                     "versionDescription":  "实时双语按段落合并、时间标签更少；Soniox Key 测试误报修复；AI 纪要/问答/卡片/同传改为通用提示词；转写每段显示时间"
                  }
              ],
     "news":  [
