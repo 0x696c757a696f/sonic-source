@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.13.8",
+                                          "date":  "2026-12-14",
+                                          "localizedDescription":  "录音后可手动生成 AI 卡片；锁屏和灵动岛实时显示转写（可在设置里开关、选择显示内容，需 iOS 16.2）",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.8/Sonic-0.13.8.ipa",
+                                          "size":  4950368,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.13.7",
                                           "date":  "2026-12-10",
                                           "localizedDescription":  "实时双语按段落合并、时间标签更少；Soniox Key 测试误报修复；AI 纪要/问答/卡片/同传改为通用提示词；转写每段显示时间",
@@ -192,11 +200,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.13.7",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.7/Sonic-0.13.7.ipa",
-                     "size":  4871727,
-                     "versionDate":  "2026-12-10",
-                     "versionDescription":  "实时双语按段落合并、时间标签更少；Soniox Key 测试误报修复；AI 纪要/问答/卡片/同传改为通用提示词；转写每段显示时间"
+                     "version":  "0.13.8",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.8/Sonic-0.13.8.ipa",
+                     "size":  4950368,
+                     "versionDate":  "2026-12-14",
+                     "versionDescription":  "录音后可手动生成 AI 卡片；锁屏和灵动岛实时显示转写（可在设置里开关、选择显示内容，需 iOS 16.2）"
                  }
              ],
     "news":  [
