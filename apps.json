@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.13.10",
+                                          "date":  "2026-12-14",
+                                          "localizedDescription":  "AI 纪要、卡片、问答切换界面或 App 后继续生成，完成后通知；卡片生成更稳；锁屏和灵动岛显示内容可分开设置",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.10/Sonic-0.13.10.ipa",
+                                          "size":  4963240,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.13.8",
                                           "date":  "2026-12-14",
                                           "localizedDescription":  "录音后可手动生成 AI 卡片；锁屏和灵动岛实时显示转写（可在设置里开关、选择显示内容，需 iOS 16.2）",
@@ -200,11 +208,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.13.8",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.8/Sonic-0.13.8.ipa",
-                     "size":  4950368,
+                     "version":  "0.13.10",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.10/Sonic-0.13.10.ipa",
+                     "size":  4963240,
                      "versionDate":  "2026-12-14",
-                     "versionDescription":  "录音后可手动生成 AI 卡片；锁屏和灵动岛实时显示转写（可在设置里开关、选择显示内容，需 iOS 16.2）"
+                     "versionDescription":  "AI 纪要、卡片、问答切换界面或 App 后继续生成，完成后通知；卡片生成更稳；锁屏和灵动岛显示内容可分开设置"
                  }
              ],
     "news":  [
