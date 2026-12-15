@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.13.11",
+                                          "date":  "2026-12-15",
+                                          "localizedDescription":  "修复录音开头没有转写：说话被误判为没人说话而暂停；开头安静时不再被当成连接失败",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.11/Sonic-0.13.11.ipa",
+                                          "size":  4963439,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.13.10",
                                           "date":  "2026-12-14",
                                           "localizedDescription":  "AI 纪要、卡片、问答切换界面或 App 后继续生成，完成后通知；卡片生成更稳；锁屏和灵动岛显示内容可分开设置",
@@ -208,11 +216,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.13.10",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.10/Sonic-0.13.10.ipa",
-                     "size":  4963240,
-                     "versionDate":  "2026-12-14",
-                     "versionDescription":  "AI 纪要、卡片、问答切换界面或 App 后继续生成，完成后通知；卡片生成更稳；锁屏和灵动岛显示内容可分开设置"
+                     "version":  "0.13.11",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.11/Sonic-0.13.11.ipa",
+                     "size":  4963439,
+                     "versionDate":  "2026-12-15",
+                     "versionDescription":  "修复录音开头没有转写：说话被误判为没人说话而暂停；开头安静时不再被当成连接失败"
                  }
              ],
     "news":  [
