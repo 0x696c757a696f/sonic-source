@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.13.13",
+                                          "date":  "2026-12-25",
+                                          "localizedDescription":  "修复网络不好之后转写反复断开：补传按网速进行，不再误判断线；切换 Wi-Fi 和蜂窝时马上重连；补传时不再漏掉内容",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.13/Sonic-0.13.13.ipa",
+                                          "size":  4980779,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.13.11",
                                           "date":  "2026-12-15",
                                           "localizedDescription":  "修复录音开头没有转写：说话被误判为没人说话而暂停；开头安静时不再被当成连接失败",
@@ -216,11 +224,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.13.11",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.11/Sonic-0.13.11.ipa",
-                     "size":  4963439,
-                     "versionDate":  "2026-12-15",
-                     "versionDescription":  "修复录音开头没有转写：说话被误判为没人说话而暂停；开头安静时不再被当成连接失败"
+                     "version":  "0.13.13",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.13/Sonic-0.13.13.ipa",
+                     "size":  4980779,
+                     "versionDate":  "2026-12-25",
+                     "versionDescription":  "修复网络不好之后转写反复断开：补传按网速进行，不再误判断线；切换 Wi-Fi 和蜂窝时马上重连；补传时不再漏掉内容"
                  }
              ],
     "news":  [
