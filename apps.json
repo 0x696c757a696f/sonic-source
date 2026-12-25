@@ -24,6 +24,14 @@
                                         },
                      "versions":  [
                                       {
+                                          "version":  "0.13.14",
+                                          "date":  "2026-12-25",
+                                          "localizedDescription":  "修复：转写有时一直空白、要重新录音才恢复。声音较小或环境吵时不再误判为没人说话；服务不出字时自动换新连接；麦克风没声音时自动重启。",
+                                          "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.14/Sonic-0.13.14.ipa",
+                                          "size":  4985837,
+                                          "minOSVersion":  "16.0"
+                                      },
+                                      {
                                           "version":  "0.13.13",
                                           "date":  "2026-12-25",
                                           "localizedDescription":  "修复网络不好之后转写反复断开：补传按网速进行，不再误判断线；切换 Wi-Fi 和蜂窝时马上重连；补传时不再漏掉内容",
@@ -224,11 +232,11 @@
                                           "minOSVersion":  "16.0"
                                       }
                                   ],
-                     "version":  "0.13.13",
-                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.13/Sonic-0.13.13.ipa",
-                     "size":  4980779,
+                     "version":  "0.13.14",
+                     "downloadURL":  "https://github.com/0x696c757a696f/sonic-source/releases/download/v0.13.14/Sonic-0.13.14.ipa",
+                     "size":  4985837,
                      "versionDate":  "2026-12-25",
-                     "versionDescription":  "修复网络不好之后转写反复断开：补传按网速进行，不再误判断线；切换 Wi-Fi 和蜂窝时马上重连；补传时不再漏掉内容"
+                     "versionDescription":  "修复：转写有时一直空白、要重新录音才恢复。声音较小或环境吵时不再误判为没人说话；服务不出字时自动换新连接；麦克风没声音时自动重启。"
                  }
              ],
     "news":  [
